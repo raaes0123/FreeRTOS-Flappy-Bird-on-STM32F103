@@ -1,0 +1,48 @@
+# Build artifacts and generated files
+Debug/
+Release/
+build/
+*.o
+*.d
+*.elf
+*.map
+*.hex
+*.bin
+*.srec
+*.lst
+*.su
+*.cyclone
+*.gdb
+*.gdbinit
+*.launch
+*.log
+
+# STM32CubeIDE specific files
+.metadata/
+.settings/
+.project
+.cproject
+.mxproject
+*.pdm
+*.ioc.backup
+*.bak
+
+# Linker scripts (if generated and not manually managed)
+*.ld
+
+# Intermediate files
+*.dep
+*.mk
+objects.list
+
+# Cube-generated backups and temporary files
+*~
+*.swp
+*.tmp
+
+# System files (OS specific)
+.DS_Store
+Thumbs.db
+
+# VS Code specific files (if used)
+.vscode/
